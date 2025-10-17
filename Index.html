@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Body Mass Index (BMI) Calculator</h1>
+    <p class="subtitle">
+      Calculate your BMI using your weight and height. Weight is limited to 100 kg.
+    </p>
+    <div class="input-group">
+      <label for="weight">Weight (in Kilograms - Max 100 kg)</label>
+      <input type="number" id="weight" max="100" min="1" placeholder="Enter weight" />
+    </div>
+    <div class="input-group">
+      <label for="height">Height (in Centimeters)</label>
+      <input type="number" id="height" min="50" placeholder="Enter height" />
+    </div>
+    <button id="calculateBtn">Calculate BMI</button>
+    <div class="output" id="resultBox">
+      Enter your data and click 'Calculate'.
+    </div>
+    <div class="bmi-categories">
+      <h2>BMI Categories</h2>
+      <ul>
+        <li><span class="underweight">Below 18.5</span>: Underweight</li>
+        <li><span class="normal">18.5 - 24.9</span>: Normal Weight</li>
+        <li><span class="overweight">25.0 - 29.9</span>: Overweight</li>
+        <li><span class="obesity">30.0 and above</span>: Obesity</li>
+      </ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

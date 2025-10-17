@@ -1,0 +1,108 @@
+body {
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  margin-top: 6px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #1744a8;
+}
+
+.output {
+  padding: 18px;
+  background: #f3f4f6;
+  border: 2px dashed #ccc;
+  color: #444;
+  margin-bottom: 1.2rem;
+  font-size: 1.04rem;
+  text-align: center;
+  border-radius: 7px;
+  min-height: 36px;
+}
+
+.bmi-categories {
+  border-top: 1px solid #eef;
+  padding-top: 1rem;
+}
+
+.bmi-categories h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.6rem;
+  color: #1a1a1a;
+}
+
+.bmi-categories li {
+  margin-bottom: 5px;
+  font-size: 0.98rem;
+}
+
+.underweight {
+  color: #2d9cdb;
+}
+
+.normal {
+  color: #22b573;
+}
+
+.overweight {
+  color: #f0ad4e;
+}
+
+.obesity {
+  color: #d9534f;
+}
